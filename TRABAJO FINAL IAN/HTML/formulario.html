@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../STYLES/formulario.css">
+    <title>Pedir Turno</title>
+</head>
+<body>
+
+    <div class="persona">
+
+        <h3>Nombre del paciente</h3>
+        <input type="text" id="nombre">
+
+        <h3>Apellido del paciente</h3>
+        <input type="text" id="apellido">
+
+        <h3>Edad</h3>
+        <input type="number" id="edad">
+
+        <h3>DNI</h3>
+        <input type="number" id="dni">
+
+        <h3>Teléfono</h3>
+        <input type="text" id="telefono">
+
+        <h3>Sexo</h3>
+        <select id="sexo">
+            <option value="masculino">Masculino</option>
+            <option value="femenino">Femenino</option>
+        </select>
+
+        <h3>Fecha del turno</h3>
+        <input type="date" id="fecha">
+
+        <h3>Hora del turno</h3>
+        <input type="time" id="hora">
+
+        <h3>Especialidad del turno</h3>
+        <select id="especialidad">
+            <option value="consulta medica">Consulta médica</option>
+            <option value="estudio">Estudio</option>
+            <option value="entrega de resultados">Entrega de resultados</option>
+        </select>
+
+        <h3>Tipo de turno</h3>
+        <select id="tipo">
+            <option value="Presencial">Presencial</option>
+            <option value="Virtual">Virtual</option>
+        </select>
+
+        <br><br>
+
+        <a href="../index.html">
+            <button type="button">Volver Atrás</button>
+        </a>
+
+        <button type="button" id="btnPedir">
+            Pedir Turno
+        </button>
+
+        <p id="mensaje"></p>
+
+    </div>
+
+    <h3>
+        Importante: estar 20 minutos antes del horario del turno.
+        En caso de cancelar, avisar con anticipación.
+    </h3>
+
+    <script src="../sistema.js"></script>
+
+</body>
+</html>
